@@ -1,0 +1,33 @@
+*{
+box-sizing:border-box;
+
+}
+img{
+    height: 300px;
+    width: 260px ;
+    height: 200px ;}
+.about{ 
+    color: rgb(186, 1, 1);
+
+}
+body{
+    background-color: black;
+}
+.douglas {
+    color: rgba(234, 11, 11, 0.5);
+}
+.text{
+    color: blanchedalmond;
+}
+.i-am-a-web-developer{
+    color: beige;
+}
+.navbar{
+    display:flex;
+    text-align:center;
+    justify-content:space-between;
+}
+body{
+    margin-right: 200px ;
+    padding-left: 200px;
+}
